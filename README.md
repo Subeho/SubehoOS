@@ -6,6 +6,12 @@ Features:
 *Peformance mode(Done by automatically pausing tasks in the background to improve Frames Per Second, and more features done to maximize FPS)
 *Very Simple and straight forward
 
+Social Media:
+Reddit: r/Subeho
+YouTube: @Subeho
+TikTok: @subehohq
+X/Twitter: @SubehoHQ
+
 Disclaimer:
 By installing and using **SubehoOS** on your personal computer, you acknowledge and agree that:
 
